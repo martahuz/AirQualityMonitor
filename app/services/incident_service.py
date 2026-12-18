@@ -392,7 +392,7 @@ def detect_incidents(
                     station_id,
                     pollutant,
                     samples,
-                    threshold.warning_threshold,
+                    threshold.critical_threshold,
                     statistics
                 )
             samples = [
